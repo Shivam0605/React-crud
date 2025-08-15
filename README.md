@@ -1,4 +1,8 @@
 # React + Vite
+<br>
+its main word is to add any data or delete any data or update any existing data.
+
+# This is mainly consist of React & maturial ui which is a CSS library written in HTML & JS.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
